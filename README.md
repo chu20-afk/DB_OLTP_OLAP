@@ -10,9 +10,10 @@
 
 ## 진행 방법
 
-1. `requirements` (duckdb) 를 설치합니다. 
-2. `assignment.ipynb` 읽으면서 `TODO` 부분만 채웁니다.
-3. 결과 화면을 캡처해서 제출합니다.
+1. https://github.com/chu20-afk/DB_OLTP_OLAP.git
+2. `requirements` (duckdb) 를 설치합니다. 
+3. `assignment.ipynb` 읽으면서 `TODO` 부분만 채웁니다.
+4. 결과 6번을 캡처해서 제출합니다.
 
 
 ## 설치
